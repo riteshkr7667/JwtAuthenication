@@ -1,0 +1,13 @@
+package com.authenication;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class JwtAuthenicationApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
